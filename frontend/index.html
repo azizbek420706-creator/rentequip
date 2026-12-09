@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RentEquip — texnika ijarasi</title>
+<meta name="claude:search" content="RentEquip is a construction and industrial equipment rental marketplace prototype in Uzbek with Russian, styled like a dispatcher's desk in graphite and safety orange with realistic machine photos. People search a catalog with list and map views, compare and calculate rent with deposit, book or put several machines in a project cart, post requests for offers, and track orders with acts, contracts and chat. Owner, renter and admin cabinets have sidebars with fleet calendars, reports, users, finance and disputes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16181B">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="RentEquip">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png">
+
+</head>
+<body>
+<div class="offline" id="maintb" hidden>Platformada texnik ishlar olib borilmoqda — yangi buyurtmalar vaqtincha qabul qilinmaydi</div>
+<div class="offline" id="offline" hidden>Internet yo'q — oxirgi ma'lumotlar ko'rsatilmoqda, dalolatnoma qoralamalari qurilmada saqlanadi</div>
+<header class="top">
+<div class="wrap hd">
+<a href="#home" class="logo" aria-label="RentEquip bosh sahifa"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 20V9l6-5 6 5v11M10 20v-5h4v5"/></svg></i>RentEquip</a>
+<nav class="nav" id="nav" aria-label="Asosiy menyu"></nav>
+<div class="hr">
+<select class="lang" id="lang" aria-label="Til"><option value="uz">O'zb</option><option value="ru">Рус</option></select>
+<button class="ib" id="theme" aria-label="Yorug' yoki qorong'i rejim"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+<span id="uicons" style="display:contents"></span>
+<span id="authArea" style="display:contents"></span>
+<button class="ib burger" id="burger" aria-label="Menyu"><svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div>
+</div>
+</header>
+
+<div id="v-home">
+<section class="hx">
+<div class="hx-l">
+<a class="hx-tag" href="#request"><b>Yangi</b>So'rov qoldiring — egalar o'zlari narx taklif qiladi</a>
+<h1>Qurilish texnikasini bir necha daqiqada ijaraga oling</h1>
+<p class="lead">Ekskavator, kran, samosval, generator va asboblar — soatbay, kunbay yoki oylik. Narx, garov va yetkazish bron qilishdan oldin ko'rinadi; pul texnika topshirilgunicha platformada turadi.</p>
+<form class="sform" id="hsearch" role="search">
+<label>Nima kerak?<input id="hq" placeholder="Ekskavator, avtokran, 100 kVt…" list="hql" autocomplete="off"></label><datalist id="hql"></datalist>
+<label>Qayerda<select id="hcity"></select></label>
+<label>Boshlanish<span id="hfromw"></span></label>
+<label>Tugash<span id="htow"></span></label>
+<button class="btn o">Topish</button>
+</form>
+<div class="hq">Ko'p qidiriladi: <button type="button" data-act="quick" data-v="Ekskavator">Ekskavator</button><button type="button" data-act="quick" data-v="Avtokran">Avtokran</button><button type="button" data-act="quick" data-v="Samosval">Samosval</button><button type="button" data-act="quick" data-v="generator">Generator</button><button type="button" data-act="quick" data-v="Perforator">Perforator</button></div>
+<div class="htr"><div><b>24 soatda javob</b>Egasi javob bermasa, buyurtma o'zi bekor bo'ladi</div><div><b>To'g'ridan-to'g'ri to'lov</b>Naqd, karta yoki bank — egasiga, vositachisiz</div><div><b>E-IMZO shartnoma</b>Qog'ozsiz, dalolatnoma bilan</div></div>
+</div>
+<div class="hx-r" id="hxr" aria-hidden="true"></div>
+</section>
+<section class="facts"><div class="wrap" id="facts"></div></section>
+
+<section class="sec"><div class="wrap">
+<div class="sh"><div><h2>Toifalar</h2><p class="mute">Yer qazishdan qo'l asboblarigacha</p></div><a href="#catalog" class="btn l s">Butun katalog</a></div>
+<div class="ctiles" id="ctiles"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><h2>Yaqin atrofda</h2><p class="mute">Toshkent bo'yicha eng yaqin texnika — ro'yxat va xaritada.</p></div><a href="#map" class="btn l s">Xaritada ochish</a></div>
+<div class="near" id="hnear"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0" hidden><div class="wrap">
+<div class="sh"><h2>Yaqinda ko'rganlaringiz</h2></div><div class="eqs" id="hrecent"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><h2>Platformada kim nima qiladi</h2><p class="mute">Har bir rol uchun alohida kabinet, bosh sahifa, hisobot va sozlamalar</p></div></div>
+<div class="roles">
+<div class="rolec"><span class="ri"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><h3 style="margin:0">Ijarachi</h3><p class="mute" style="margin:0">Qurilish kompaniyasi yoki pudratchi</p><ul><li>Qidirish, solishtirish, kalkulyator</li><li>Bron, loyiha savati, so'rov qoldirish</li><li>Shartnoma, to'lov, kuzatish, dalolatnoma</li><li>Loyihalar bo'yicha xarajat hisobotlari</li></ul><button class="btn o" data-act="reg-role" data-v="renter">Ijarachi sifatida boshlash</button></div>
+<div class="rolec dk"><span class="ri"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg></span><h3 style="margin:0;color:#fff">Uskuna egasi</h3><p class="mute" style="margin:0">Texnikasini ijaraga beruvchi kompaniya yoki shaxs</p><ul><li>E'lonlar, holatlar, narx tavsiyasi</li><li>Park kalendari: kun, hafta, oy</li><li>24 soatlik taymer bilan buyurtmalar</li><li>Daromad va yuklanish hisobotlari</li></ul><button class="btn o" data-act="reg-role" data-v="owner">Egasi sifatida boshlash</button></div>
+<div class="rolec"><span class="ri"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c.8-3.5 3.5-5 7-5s6.2 1.5 7 5M16 4.5a3.5 3.5 0 0 1 0 7M18 15c2 .6 3.4 2.2 4 5"/></svg></span><h3 style="margin:0">Kompaniya jamoasi</h3><p class="mute" style="margin:0">Menejer va prorablar bitta hisob ostida</p><ul><li>Har bir xodimga alohida ruxsatlar</li><li>Prorab telefonda dalolatnoma to'ldiradi</li><li>Barcha to'lovlar tarixi bir joyda</li><li>Bitta kompaniya — ikki rol</li></ul><a class="btn l" href="#register">Kompaniyani ro'yxatdan o'tkazish</a></div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><h2>Mashhur texnika</h2><p class="mute">Eng ko'p ijaraga olinganlar</p></div><a href="#catalog" class="btn l s">Hammasini ko'rish</a></div>
+<div class="eqs" id="hpop"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="two">
+<div class="side"><h2>Qaysi texnika kerak?</h2><p class="mute">Ish turi va hajmini tanlang — mos texnika va mutaxassis maslahati.</p><div class="row" id="hjob" style="gap:6px;margin-bottom:12px"></div><div class="seg" id="hsize"></div></div>
+<div class="side" id="hres" style="display:flex;flex-direction:column;gap:8px"></div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><h2>Ijara qanday o'tadi</h2><p class="mute">Qidiruvdan garov qaytishigacha</p></div></div>
+<div class="flow"><div><b>Toping</b><span>Sanalar bo'yicha faqat bo'sh texnika</span></div><div><b>Hisoblang</b><span>Operator, yetkazish, garov</span></div><div><b>Bron qiling</b><span>Egasi 24 soat ichida javob beradi</span></div><div><b>To'lang</b><span>Usulni o'zingiz tanlaysiz, pul to'g'ridan-to'g'ri egaga</span></div><div><b>Qabul qiling</b><span>Kuzatish, QR va topshirish dalolatnomasi</span></div><div><b>Qaytaring</b><span>Garov 3 ish kunida, ikki tomonlama baho</span></div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><h2>Loyiha uchun tayyor to'plamlar</h2><p class="mute">Bir ish uchun kerakli texnika bitta savatda, chegirma bilan</p></div></div>
+<div class="grid g3" id="hkits"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><h2>O'zbekiston tizimlari bilan ishlaydi</h2><p class="mute">Hujjat va to'lovlar qog'ozsiz</p></div></div>
+<div class="integ">
+<div><div class="lg">E-IMZO</div><span>Ijara shartnomasi buyurtma tasdiqlanganda tuziladi va elektron imzolanadi.</span></div>
+<div><div class="lg">Dalolatnoma</div><span>Topshirish va qaytarish foto, moto-soat va imzo bilan — o'zgartirib bo'lmaydi.</span></div>
+<div><div class="lg">OpenStreetMap</div><span>Texnika va obyekt haqiqiy xaritada, masofa va yetkazish narxi avtomatik hisoblanadi.</span></div>
+<div><div class="lg">To'g'ridan-to'g'ri to'lov</div><span>Naqd, karta yoki bank o'tkazmasi — egasiga. Egasi pul kelganini saytda tasdiqlaydi.</span></div>
+</div>
+
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="appb"><div><h2>Telefoningizga ilova sifatida o'rnating</h2><p class="mute">Do'kondan yuklab olish shart emas: sayt bosh ekranga ilova kabi qo'shiladi va to'liq ekranda ochiladi.</p><ul><li>Pastki menyuda rolingizga mos 5 ta asosiy bo'lim</li><li>Bildirishnomalar va tez ochilish</li><li>Dalolatnoma uchun kamera to'g'ridan-to'g'ri</li></ul><div class="row" style="margin-top:14px"><button class="btn o" data-act="install">Ilovani o'rnatish</button><a class="btn l" href="#about">Qanday o'rnatiladi</a></div></div>
+<div class="phone" aria-hidden="true"><div class="scr"><div class="tb" style="background:#16181B">RentEquip</div><div class="bub"><img src="img/exc.jpg" alt=""><b>#1042 · Ekskavator CAT 320D2</b><br>Yetkazilmoqda · ETA 20 daqiqa</div><div class="bub"><b>Bugungi vazifalar</b><br>2 ta buyurtma tasdiq kutmoqda<br>1 ta dalolatnoma to'ldirilmagan</div><div class="kb" style="grid-template-columns:repeat(5,1fr);font-size:10px"><span style="color:#FF5A1F">Bosh</span><span style="color:#626770">Katalog</span><span style="color:#626770">Buyurt.</span><span style="color:#626770">Xabar</span><span style="color:#626770">Profil</span></div></div></div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="earn">
+<div><h2>Texnikangiz qancha topishi mumkin?</h2><p>Kunlik tarif va oydagi ijara kunlarini tanlang. Komissiya oldindan ko'rinadi.</p>
+<div class="grid g2" style="gap:12px"><label>Texnika turi<select id="ecat"></select></label><label>Oyiga ijara kunlari: <b id="edv" style="color:#fff">18</b><input type="range" id="edays" min="4" max="30" value="18"></label></div>
+<div class="row" style="margin-top:18px"><button class="btn d" data-act="go-add">Uskuna joylash</button></div></div>
+<div class="res" id="eres"></div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<div class="sh"><h2>Ko'p beriladigan savollar</h2><a href="#help" class="btn l s">Yordam markazi</a></div>
+<div class="faq">
+<details><summary>Garov qachon qaytariladi?</summary><p>Qaytarish dalolatnomasi imzolanib, egasi zarar da'vosi qo'ymasa — 3 ish kuni ichida. Da'vo bo'lsa, ijarachi rozi bo'ladi yoki nizo ochadi; qarorni administrator chiqaradi.</p></details>
+<details><summary>Buyurtmani bekor qilsam nima bo'ladi?</summary><p>Ijaraga 48 soatdan ko'p qolgan bo'lsa — to'lov to'liq qaytariladi. Kam qolgan bo'lsa, bir kunlik ijara narxi ushlab qolinadi.</p></details>
+<details><summary>Egasi javob bermasa-chi?</summary><p>Egasi 24 soat ichida tasdiqlashi yoki sabab bilan rad etishi kerak. Aks holda buyurtma avtomatik bekor bo'ladi va sanalar bo'shaydi.</p></details>
+<details><summary>Ilovani telefonga qanday o'rnataman?</summary><p>Android (Chrome): menyu → «Ilovani o'rnatish». iPhone (Safari): «Ulashish» → «Bosh ekranga qo'shish». Batafsil — «Ilova haqida» sahifasida.</p></details>
+<details><summary>Bir nechta texnikani birga olsa bo'ladimi?</summary><p>Ha. Loyiha savatiga qo'shing yoki tayyor to'plamni tanlang — barcha so'rovlar bitta loyiha ostida yuboriladi.</p></details>
+<details><summary>Texnikamni joylash uchun nima kerak?</summary><p>Guvohnoma yoki pasport, texnik pasport, sug'urta polisi va texnik ko'rik hujjati. Administrator tekshirgach e'lon faol bo'ladi.</p></details>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<h3>Hududlar va toifalar bo'yicha</h3><nav class="seo" id="seo" aria-label="Hududlar va toifalar"></nav>
+</div></section>
+</div>
+
+<main id="app" hidden></main>
+
+<footer><div class="wrap">
+<div class="grid g4">
+<div><a href="#home" class="logo"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 20V9l6-5 6 5v11M10 20v-5h4v5"/></svg></i>RentEquip</a><p class="fsm" style="margin-top:12px">Qurilish va sanoat uskunalarini ijaraga berish va olish platformasi.</p></div>
+<div><h4>Ijarachilarga</h4><a href="#catalog">Katalog</a><a href="#map">Xaritada qidirish</a><a href="#request">So'rov qoldirish</a><a href="#calculator">Kalkulyator</a><a href="#compare">Solishtirish</a><a href="#cart">Loyiha savati</a></div>
+<div><h4>Egalarga</h4><a href="#add" data-act="go-add">Uskuna joylash</a><a href="#owner" data-act="go-owner">Egasi kabineti</a><a href="#request">Ochiq so'rovlar</a></div>
+<div><h4>Yordam</h4><a href="#help">Yordam markazi</a><a href="#about">Ilova haqida</a><a href="#terms">Foydalanish shartlari</a><a href="#privacy">Maxfiylik siyosati</a><a href="#login">Kirish</a><a href="#register">Ro'yxatdan o'tish</a><span class="fsm" style="display:block;margin-top:8px">Aloqa: +998 71 200-00-00 · info@rentequip.uz</span></div>
+</div>
+<p class="fsm" style="margin:30px 0 0">© 2026 RentEquip. Platforma to'lovlarni ushlab turmaydi: ijarachi ijara haqini to'g'ridan-to'g'ri ijaraga beruvchiga to'laydi.</p>
+</div></footer>
+
+<nav class="bnav" id="bnav" aria-label="Pastki menyu"></nav>
+<div class="instb" id="instb" hidden><img src="icons/icon-192.png" alt=""><div style="flex:1"><b>RentEquip ilovasi</b><div style="font-size:13px;color:#B9BDC4">Bosh ekranga qo'shing — tezroq ochiladi</div></div><button class="btn o s" data-act="install">O'rnatish</button><button class="btn s" style="background:none;color:#fff" data-act="instb-x" aria-label="Yopish">×</button></div>
+
+<button class="sup" data-act="support" aria-label="Yordam chati"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></button>
+<div class="supw" id="supw" role="dialog" aria-label="Yordam chati"><div class="sh0"><b>Yordam xizmati</b><div style="font-size:13px;color:#B9BDC4">Odatda 5 daqiqada javob beramiz</div></div><div class="chat" id="supchat"></div><div class="qk"><button data-act="supq" data-v="Garov qachon qaytadi?">Garov qachon qaytadi?</button><button data-act="supq" data-v="Bekor qilish shartlari qanday?">Bekor qilish</button><button data-act="supq" data-v="Pul qachon tushadi?">Pul qachon tushadi?</button></div><form class="row" id="supf" style="padding:0 12px 12px;flex-wrap:nowrap"><input id="supin" placeholder="Savolingizni yozing" aria-label="Savol"><button class="btn o">Yuborish</button></form></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="mbox"><button class="mx" data-act="close" aria-label="Yopish">×</button><div id="mbody"></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="cbar" id="cbar"><span id="cbt"></span><a href="#compare" class="btn o s">Solishtirish</a><button class="btn s" data-act="cmp-clear" style="background:transparent;color:#fff">Tozalash</button></div>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin="anonymous">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer crossorigin="anonymous"></script>
+<script src="js/config.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<script src="js/data.js" defer></script>
+<script src="js/core.js" defer></script>
+<script src="js/views-public.js" defer></script>
+<script src="js/map.js" defer></script>
+<script src="js/views-order.js" defer></script>
+<script src="js/views-cab.js" defer></script>
+<script src="js/api.js" defer></script>
+<script src="js/auth.js" defer></script>
+<script src="js/workspace.js" defer></script>
+<script src="js/views-role.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/live.js" defer></script>
+</body>
+</html>

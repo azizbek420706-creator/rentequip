@@ -1,0 +1,780 @@
+{
+ "cats": [
+  {
+   "id": "exc",
+   "name": "Yer qazish",
+   "sub": [
+    {
+     "n": "Ekskavator",
+     "t": [
+      "Gusenitsali",
+      "G'ildirakli",
+      "Mini"
+     ]
+    },
+    {
+     "n": "Buldozer",
+     "t": [
+      "Gusenitsali"
+     ]
+    },
+    {
+     "n": "Frontal yuklagich",
+     "t": [
+      "G'ildirakli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lift",
+   "name": "Ko'tarish texnikasi",
+   "sub": [
+    {
+     "n": "Avtokran",
+     "t": [
+      "25 t gacha",
+      "50 t gacha"
+     ]
+    },
+    {
+     "n": "Minora kran",
+     "t": [
+      "6 t gacha",
+      "10 t gacha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truck",
+   "name": "Yuk transporti",
+   "sub": [
+    {
+     "n": "Samosval",
+     "t": [
+      "25 t gacha"
+     ]
+    },
+    {
+     "n": "Bortli yuk mashinasi",
+     "t": [
+      "5 t gacha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conc",
+   "name": "Beton uskunalari",
+   "sub": [
+    {
+     "n": "Avtobetonaralashtirgich",
+     "t": [
+      "9 m³"
+     ]
+    },
+    {
+     "n": "Beton nasosi",
+     "t": [
+      "36 m strela"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gen",
+   "name": "Generatorlar",
+   "sub": [
+    {
+     "n": "Dizel generator",
+     "t": [
+      "100 kVt gacha",
+      "100 kVt dan ortiq"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comp",
+   "name": "Kompressorlar",
+   "sub": [
+    {
+     "n": "Dizel kompressor",
+     "t": [
+      "5 m³/daq gacha",
+      "5 m³/daq dan ortiq"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tool",
+   "name": "Qo'l asboblari",
+   "sub": [
+    {
+     "n": "Perforator",
+     "t": [
+      "SDS-max"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scaf",
+   "name": "Iskala va opalubka",
+   "sub": [
+    {
+     "n": "Ramali iskala",
+     "t": [
+      "100 m²"
+     ]
+    }
+   ]
+  }
+ ],
+ "schema": {
+  "exc": [
+   "Kovsh hajmi, m³",
+   "Qazish chuqurligi, m",
+   "Og'irligi, t",
+   "Quvvat, ot kuchi"
+  ],
+  "lift": [
+   "Yuk ko'tarish, t",
+   "Strela uzunligi, m",
+   "Ko'tarish balandligi, m"
+  ],
+  "truck": [
+   "Yuk ko'tarish, t",
+   "Kuzov hajmi, m³",
+   "G'ildirak formulasi"
+  ],
+  "conc": [
+   "Hajm, m³",
+   "Strela uzunligi, m",
+   "Unumdorlik, m³/soat"
+  ],
+  "gen": [
+   "Quvvat, kVt",
+   "Yoqilg'i sarfi, l/soat",
+   "Kuchlanish, V"
+  ],
+  "comp": [
+   "Unumdorlik, m³/daq",
+   "Bosim, bar"
+  ],
+  "tool": [
+   "Quvvat, Vt",
+   "Zarba energiyasi, J"
+  ],
+  "scaf": [
+   "Maydon, m²",
+   "Balandlik, m"
+  ]
+ },
+ "items": [
+  {
+   "name": "Ekskavator CAT 320D2",
+   "category_id": "exc",
+   "sub": "Ekskavator",
+   "type": "Gusenitsali",
+   "brand": "Caterpillar",
+   "model": "320D2",
+   "year": 2019,
+   "condition": "A'lo",
+   "city": "Toshkent",
+   "area": "Sergeli t.",
+   "map_x": 44,
+   "map_y": 78,
+   "price_hour": 380000,
+   "price_day": 2900000,
+   "min_days": 1,
+   "min_hours": 4,
+   "operator_price": 450000,
+   "operator_required": false,
+   "operator_included": false,
+   "delivery_per_km": 18000,
+   "delivery_min": 600000,
+   "self_pickup": false,
+   "insured": true,
+   "deposit": 15000000,
+   "promo_pct": 0,
+   "capacity_t": 0,
+   "power_kw": 91,
+   "specs": {
+    "Kovsh hajmi": "1,2 m³",
+    "Qazish chuqurligi": "6,7 m",
+    "Og'irligi": "20,5 t",
+    "Quvvat": "122 ot kuchi",
+    "Moto-soat": "7 840"
+   },
+   "photos": [
+    "img/exc.jpg",
+    "img/exc.jpg",
+    "img/exc.jpg"
+   ],
+   "rating": 4.9,
+   "reviews_count": 38,
+   "rentals_count": 126,
+   "owner": 0
+  },
+  {
+   "name": "Avtokran KS-45717 25 t",
+   "category_id": "lift",
+   "sub": "Avtokran",
+   "type": "25 t gacha",
+   "brand": "Ivanovets",
+   "model": "KS-45717",
+   "year": 2020,
+   "condition": "Yaxshi",
+   "city": "Toshkent",
+   "area": "Yunusobod t.",
+   "map_x": 56,
+   "map_y": 22,
+   "price_hour": 450000,
+   "price_day": 3600000,
+   "min_days": 1,
+   "min_hours": 4,
+   "operator_price": 0,
+   "operator_required": true,
+   "operator_included": true,
+   "delivery_per_km": 0,
+   "delivery_min": 0,
+   "self_pickup": false,
+   "insured": true,
+   "deposit": 20000000,
+   "promo_pct": 0,
+   "capacity_t": 25,
+   "power_kw": 0,
+   "specs": {
+    "Yuk ko'tarish": "25 t",
+    "Strela uzunligi": "28 m",
+    "Ko'tarish balandligi": "29 m",
+    "Baza": "KamAZ 6×4"
+   },
+   "photos": [
+    "img/crane.jpg",
+    "img/crane.jpg",
+    "img/crane.jpg"
+   ],
+   "rating": 4.8,
+   "reviews_count": 52,
+   "rentals_count": 164,
+   "owner": 1
+  },
+  {
+   "name": "Buldozer Shantui SD16",
+   "category_id": "exc",
+   "sub": "Buldozer",
+   "type": "Gusenitsali",
+   "brand": "Shantui",
+   "model": "SD16",
+   "year": 2018,
+   "condition": "Yaxshi",
+   "city": "Toshkent viloyati",
+   "area": "Chirchiq",
+   "map_x": 86,
+   "map_y": 10,
+   "price_hour": 320000,
+   "price_day": 2500000,
+   "min_days": 1,
+   "min_hours": 8,
+   "operator_price": 400000,
+   "operator_required": true,
+   "operator_included": false,
+   "delivery_per_km": 22000,
+   "delivery_min": 900000,
+   "self_pickup": false,
+   "insured": false,
+   "deposit": 12000000,
+   "promo_pct": 0,
+   "capacity_t": 0,
+   "power_kw": 120,
+   "specs": {
+    "Quvvat": "163 ot kuchi",
+    "Pichoq hajmi": "4,5 m³",
+    "Og'irligi": "17 t"
+   },
+   "photos": [
+    "img/dozer.jpg",
+    "img/dozer.jpg",
+    "img/dozer.jpg"
+   ],
+   "rating": 4.6,
+   "reviews_count": 21,
+   "rentals_count": 61,
+   "owner": 2
+  },
+  {
+   "name": "Samosval Shacman X3000 25 t",
+   "category_id": "truck",
+   "sub": "Samosval",
+   "type": "25 t gacha",
+   "brand": "Shacman",
+   "model": "X3000",
+   "year": 2021,
+   "condition": "A'lo",
+   "city": "Toshkent",
+   "area": "Yashnobod t.",
+   "map_x": 66,
+   "map_y": 44,
+   "price_hour": 220000,
+   "price_day": 1700000,
+   "min_days": 1,
+   "min_hours": 4,
+   "operator_price": 0,
+   "operator_required": true,
+   "operator_included": true,
+   "delivery_per_km": 0,
+   "delivery_min": 0,
+   "self_pickup": false,
+   "insured": true,
+   "deposit": 8000000,
+   "promo_pct": 0,
+   "capacity_t": 25,
+   "power_kw": 0,
+   "specs": {
+    "Yuk ko'tarish": "25 t",
+    "Kuzov hajmi": "20 m³",
+    "G'ildirak formulasi": "6×4"
+   },
+   "photos": [
+    "img/truck.jpg",
+    "img/truck.jpg",
+    "img/truck.jpg"
+   ],
+   "rating": 4.7,
+   "reviews_count": 64,
+   "rentals_count": 210,
+   "owner": 1
+  },
+  {
+   "name": "Frontal yuklagich SDLG L956F",
+   "category_id": "exc",
+   "sub": "Frontal yuklagich",
+   "type": "G'ildirakli",
+   "brand": "SDLG",
+   "model": "L956F",
+   "year": 2020,
+   "condition": "Yaxshi",
+   "city": "Toshkent",
+   "area": "Chilonzor t.",
+   "map_x": 30,
+   "map_y": 54,
+   "price_hour": 260000,
+   "price_day": 2000000,
+   "min_days": 1,
+   "min_hours": 4,
+   "operator_price": 350000,
+   "operator_required": false,
+   "operator_included": false,
+   "delivery_per_km": 16000,
+   "delivery_min": 500000,
+   "self_pickup": true,
+   "insured": true,
+   "deposit": 10000000,
+   "promo_pct": 0,
+   "capacity_t": 5,
+   "power_kw": 162,
+   "specs": {
+    "Yuk ko'tarish": "5 t",
+    "Kovsh hajmi": "3 m³",
+    "Quvvat": "162 kVt"
+   },
+   "photos": [
+    "img/loader.jpg",
+    "img/loader.jpg",
+    "img/loader.jpg"
+   ],
+   "rating": 4.8,
+   "reviews_count": 29,
+   "rentals_count": 88,
+   "owner": 0
+  },
+  {
+   "name": "Avtobetonaralashtirgich Howo 9 m³",
+   "category_id": "conc",
+   "sub": "Avtobetonaralashtirgich",
+   "type": "9 m³",
+   "brand": "Sinotruk Howo",
+   "model": "ZZ5257",
+   "year": 2019,
+   "condition": "Yaxshi",
+   "city": "Toshkent",
+   "area": "Olmazor t.",
+   "map_x": 38,
+   "map_y": 30,
+   "price_hour": 240000,
+   "price_day": 1850000,
+   "min_days": 1,
+   "min_hours": 4,
+   "operator_price": 0,
+   "operator_required": true,
+   "operator_included": true,
+   "delivery_per_km": 0,
+   "delivery_min": 0,
+   "self_pickup": false,
+   "insured": true,
+   "deposit": 9000000,
+   "promo_pct": 0,
+   "capacity_t": 0,
+   "power_kw": 0,
+   "specs": {
+    "Baraban hajmi": "9 m³",
+    "Aylanish tezligi": "0–14 ayl/daq"
+   },
+   "photos": [
+    "img/mixer.jpg",
+    "img/mixer.jpg",
+    "img/mixer.jpg"
+   ],
+   "rating": 4.7,
+   "reviews_count": 33,
+   "rentals_count": 97,
+   "owner": 1
+  },
+  {
+   "name": "Dizel generator Cummins 100 kVt",
+   "category_id": "gen",
+   "sub": "Dizel generator",
+   "type": "100 kVt gacha",
+   "brand": "Cummins",
+   "model": "C110D5",
+   "year": 2022,
+   "condition": "A'lo",
+   "city": "Toshkent",
+   "area": "Mirobod t.",
+   "map_x": 54,
+   "map_y": 48,
+   "price_hour": 90000,
+   "price_day": 650000,
+   "min_days": 1,
+   "min_hours": 24,
+   "operator_price": 0,
+   "operator_required": false,
+   "operator_included": false,
+   "delivery_per_km": 9000,
+   "delivery_min": 250000,
+   "self_pickup": true,
+   "insured": true,
+   "deposit": 5000000,
+   "promo_pct": 0,
+   "capacity_t": 0,
+   "power_kw": 100,
+   "specs": {
+    "Quvvat": "100 kVt / 125 kVA",
+    "Yoqilg'i sarfi": "21 l/soat (75%)",
+    "Kuchlanish": "400/230 V"
+   },
+   "photos": [
+    "img/gen.jpg",
+    "img/gen.jpg",
+    "img/gen.jpg"
+   ],
+   "rating": 4.9,
+   "reviews_count": 47,
+   "rentals_count": 152,
+   "owner": 2
+  },
+  {
+   "name": "Kompressor Atlas Copco XAS 97",
+   "category_id": "comp",
+   "sub": "Dizel kompressor",
+   "type": "5 m³/daq dan ortiq",
+   "brand": "Atlas Copco",
+   "model": "XAS 97",
+   "year": 2020,
+   "condition": "Yaxshi",
+   "city": "Samarqand",
+   "area": "Samarqand sh.",
+   "map_x": null,
+   "map_y": null,
+   "price_hour": 70000,
+   "price_day": 520000,
+   "min_days": 1,
+   "min_hours": 24,
+   "operator_price": 0,
+   "operator_required": false,
+   "operator_included": false,
+   "delivery_per_km": 12000,
+   "delivery_min": 200000,
+   "self_pickup": true,
+   "insured": false,
+   "deposit": 4000000,
+   "promo_pct": 0,
+   "capacity_t": 0,
+   "power_kw": 0,
+   "specs": {
+    "Unumdorlik": "5,3 m³/daq",
+    "Bosim": "7 bar"
+   },
+   "photos": [
+    "img/comp.jpg",
+    "img/comp.jpg",
+    "img/comp.jpg"
+   ],
+   "rating": 4.3,
+   "reviews_count": 12,
+   "rentals_count": 31,
+   "owner": 3
+  },
+  {
+   "name": "Perforator Bosch GBH 8-45 DV",
+   "category_id": "tool",
+   "sub": "Perforator",
+   "type": "SDS-max",
+   "brand": "Bosch",
+   "model": "GBH 8-45 DV",
+   "year": 2023,
+   "condition": "A'lo",
+   "city": "Toshkent",
+   "area": "Shayxontohur t.",
+   "map_x": 46,
+   "map_y": 40,
+   "price_hour": 18000,
+   "price_day": 120000,
+   "min_days": 1,
+   "min_hours": 24,
+   "operator_price": 0,
+   "operator_required": false,
+   "operator_included": false,
+   "delivery_per_km": 5000,
+   "delivery_min": 60000,
+   "self_pickup": true,
+   "insured": false,
+   "deposit": 1500000,
+   "promo_pct": 0,
+   "capacity_t": 0,
+   "power_kw": 1.5,
+   "specs": {
+    "Zarba energiyasi": "12,5 J",
+    "Quvvat": "1 500 Vt",
+    "Patron": "SDS-max"
+   },
+   "photos": [
+    "img/drill.jpg",
+    "img/drill.jpg",
+    "img/drill.jpg"
+   ],
+   "rating": 4.8,
+   "reviews_count": 71,
+   "rentals_count": 340,
+   "owner": 2
+  },
+  {
+   "name": "Ramali iskala 100 m²",
+   "category_id": "scaf",
+   "sub": "Ramali iskala",
+   "type": "100 m²",
+   "brand": "Layher",
+   "model": "Blitz",
+   "year": 2021,
+   "condition": "Yaxshi",
+   "city": "Toshkent",
+   "area": "Bektemir t.",
+   "map_x": 76,
+   "map_y": 70,
+   "price_hour": 0,
+   "price_day": 250000,
+   "min_days": 7,
+   "min_hours": 0,
+   "operator_price": 0,
+   "operator_required": false,
+   "operator_included": false,
+   "delivery_per_km": 8000,
+   "delivery_min": 300000,
+   "self_pickup": true,
+   "insured": false,
+   "deposit": 3000000,
+   "promo_pct": 0,
+   "capacity_t": 0,
+   "power_kw": 0,
+   "specs": {
+    "Maydon": "100 m²",
+    "Balandligi": "24 m gacha",
+    "Material": "Galvanizlangan po'lat"
+   },
+   "photos": [
+    "img/scaf.jpg",
+    "img/scaf.jpg",
+    "img/scaf.jpg"
+   ],
+   "rating": 4.6,
+   "reviews_count": 18,
+   "rentals_count": 44,
+   "owner": 1
+  },
+  {
+   "name": "Mini ekskavator JCB 8018",
+   "category_id": "exc",
+   "sub": "Ekskavator",
+   "type": "Mini",
+   "brand": "JCB",
+   "model": "8018 CTS",
+   "year": 2021,
+   "condition": "A'lo",
+   "city": "Toshkent",
+   "area": "Uchtepa t.",
+   "map_x": 22,
+   "map_y": 42,
+   "price_hour": 190000,
+   "price_day": 1400000,
+   "min_days": 1,
+   "min_hours": 4,
+   "operator_price": 300000,
+   "operator_required": false,
+   "operator_included": false,
+   "delivery_per_km": 12000,
+   "delivery_min": 400000,
+   "self_pickup": true,
+   "insured": true,
+   "deposit": 7000000,
+   "promo_pct": 15,
+   "capacity_t": 0,
+   "power_kw": 14,
+   "specs": {
+    "Kovsh hajmi": "0,04 m³",
+    "Qazish chuqurligi": "2,4 m",
+    "Og'irligi": "1,8 t",
+    "Kengligi": "0,98 m"
+   },
+   "photos": [
+    "img/mini.jpg",
+    "img/mini.jpg",
+    "img/mini.jpg"
+   ],
+   "rating": 4.9,
+   "reviews_count": 26,
+   "rentals_count": 79,
+   "owner": 0
+  },
+  {
+   "name": "Minora kran Zoomlion TC5610",
+   "category_id": "lift",
+   "sub": "Minora kran",
+   "type": "6 t gacha",
+   "brand": "Zoomlion",
+   "model": "TC5610",
+   "year": 2019,
+   "condition": "Yaxshi",
+   "city": "Toshkent",
+   "area": "Mirzo Ulug'bek t.",
+   "map_x": 70,
+   "map_y": 30,
+   "price_hour": 0,
+   "price_day": 2200000,
+   "min_days": 30,
+   "min_hours": 0,
+   "operator_price": 500000,
+   "operator_required": true,
+   "operator_included": false,
+   "delivery_per_km": 0,
+   "delivery_min": 8000000,
+   "self_pickup": false,
+   "insured": true,
+   "deposit": 25000000,
+   "promo_pct": 0,
+   "capacity_t": 6,
+   "power_kw": 0,
+   "specs": {
+    "Maks. yuk": "6 t",
+    "Strela": "56 m",
+    "Ilgak balandligi": "40,5 m"
+   },
+   "photos": [
+    "img/tower.jpg",
+    "img/tower.jpg",
+    "img/tower.jpg"
+   ],
+   "rating": 4.7,
+   "reviews_count": 9,
+   "rentals_count": 14,
+   "owner": 0
+  },
+  {
+   "name": "Beton nasosi Putzmeister 36 m",
+   "category_id": "conc",
+   "sub": "Beton nasosi",
+   "type": "36 m strela",
+   "brand": "Putzmeister",
+   "model": "M36-4",
+   "year": 2018,
+   "condition": "Yaxshi",
+   "city": "Toshkent",
+   "area": "Yakkasaroy t.",
+   "map_x": 50,
+   "map_y": 58,
+   "price_hour": 520000,
+   "price_day": 3900000,
+   "min_days": 1,
+   "min_hours": 4,
+   "operator_price": 0,
+   "operator_required": true,
+   "operator_included": true,
+   "delivery_per_km": 0,
+   "delivery_min": 0,
+   "self_pickup": false,
+   "insured": true,
+   "deposit": 20000000,
+   "promo_pct": 0,
+   "capacity_t": 0,
+   "power_kw": 0,
+   "specs": {
+    "Strela uzunligi": "36 m",
+    "Unumdorlik": "160 m³/soat"
+   },
+   "photos": [
+    "img/pump.jpg",
+    "img/pump.jpg",
+    "img/pump.jpg"
+   ],
+   "rating": 4.8,
+   "reviews_count": 22,
+   "rentals_count": 57,
+   "owner": 1
+  },
+  {
+   "name": "Bortli yuk mashinasi Isuzu NQR 5 t",
+   "category_id": "truck",
+   "sub": "Bortli yuk mashinasi",
+   "type": "5 t gacha",
+   "brand": "Isuzu",
+   "model": "NQR 90",
+   "year": 2017,
+   "condition": "Qoniqarli",
+   "city": "Andijon",
+   "area": "Andijon sh.",
+   "map_x": null,
+   "map_y": null,
+   "price_hour": 110000,
+   "price_day": 800000,
+   "min_days": 1,
+   "min_hours": 4,
+   "operator_price": 0,
+   "operator_required": true,
+   "operator_included": true,
+   "delivery_per_km": 0,
+   "delivery_min": 0,
+   "self_pickup": false,
+   "insured": false,
+   "deposit": 3000000,
+   "promo_pct": 0,
+   "capacity_t": 5,
+   "power_kw": 0,
+   "specs": {
+    "Yuk ko'tarish": "5 t",
+    "Kuzov": "5,2 × 2,2 m"
+   },
+   "photos": [
+    "img/flat.jpg",
+    "img/flat.jpg",
+    "img/flat.jpg"
+   ],
+   "rating": 3.9,
+   "reviews_count": 8,
+   "rentals_count": 20,
+   "owner": 3
+  }
+ ]
+}

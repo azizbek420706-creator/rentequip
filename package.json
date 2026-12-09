@@ -1,0 +1,15 @@
+{
+  "name": "rentequip",
+  "version": "5.0.0",
+  "private": true,
+  "description": "RentEquip — qurilish texnikasi ijarasi platformasi (sayt + API)",
+  "scripts": {
+    "install-all": "npm --prefix backend install",
+    "setup": "npm --prefix backend run setup",
+    "start": "npm --prefix backend start",
+    "dev": "npm --prefix backend run dev",
+    "test": "npm --prefix backend test",
+    "demo": "npx --yes serve frontend -l 8080"
+  },
+  "engines": { "node": ">=20" }
+}

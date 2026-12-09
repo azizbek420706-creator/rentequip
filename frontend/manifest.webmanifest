@@ -1,0 +1,23 @@
+{
+  "name": "RentEquip — texnika ijarasi",
+  "short_name": "RentEquip",
+  "description": "Qurilish va sanoat texnikasini ijaraga olish va berish platformasi",
+  "lang": "uz",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#16181B",
+  "theme_color": "#16181B",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Katalog", "url": "./index.html#catalog"},
+    {"name": "Buyurtmalarim", "url": "./index.html#orders"},
+    {"name": "So'rov qoldirish", "url": "./index.html#request"}
+  ]
+}
